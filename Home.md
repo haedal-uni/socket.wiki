@@ -4,6 +4,7 @@
 
 <br>
 
+왼쪽 : 관리자 페이지 , 오른쪽 : user 페이지 
 ![AC_ 20230128-054153](https://user-images.githubusercontent.com/74857364/215193463-51d7f814-8496-461d-86b4-9f04d94bb731.gif)
 
 <br>
@@ -18,6 +19,8 @@
 ---
 
 ## [#5] refactoring
+
+왼쪽 : user 페이지 , 오른쪽 : 관리자 페이지
 
 ![AC_ 20230129-040520](https://user-images.githubusercontent.com/74857364/215354886-a39dda20-1b52-4e70-a958-ceb1e1fb1843.gif)
 
