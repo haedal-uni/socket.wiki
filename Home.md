@@ -25,5 +25,16 @@
 ![AC_ 20230129-040520](https://user-images.githubusercontent.com/74857364/215354886-a39dda20-1b52-4e70-a958-ceb1e1fb1843.gif)
 
 - 삭제 버튼을 누르면 5분뒤에 삭제하기
-- 채팅방을 만들지 않은 경우 조회 시 customException 활용
+- 채팅방을 만들지 않은 경우 조회 시 CustomException 활용
 
+<br><br>
+
+---
+
+## [#11] 채팅 저장하기 
+
+왼쪽 : user 페이지 , 오른쪽 : 관리자 페이지
+
+![AC_ 20230207-053150](https://user-images.githubusercontent.com/74857364/217248124-9e0ef4ff-30a0-4fd2-a3ff-8eef31909b54.gif)
+
+- 채팅방을 나가도 이 전 기록을 볼 수 있다.
