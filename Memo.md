@@ -22,3 +22,11 @@ public void call(int i) {
 그렇다면 `@Async`를 빼면 순서대로 뜰까?
 
 <img src = https://user-images.githubusercontent.com/74857364/219897925-5fadfca8-2796-492b-af1d-e89695a82ec1.png width="30%">
+
+<br><br>
+
+---
+
+### ClientAbortException 아예 안뜨게 하는 방법은 없는걸까??
+[[기능 추가] 채팅방 알림 #16](https://github.com/haedal-uni/socket/issues/16) 에서 EventSource가 3초마다 재연결을 한다고 하는데
+그러면 ClientAbortException이 떠도 다시 재연결을 할테니 이 오류는 가볍게 봐도 되는걸까??
