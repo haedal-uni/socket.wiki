@@ -42,7 +42,7 @@ Apache에서 만든 자바로 만들어진 웹 어플리케이션 성능 테스�
 설치 및 사용하기 쉬울 것 같아서 사용
 
 - Thread Group
-  - Number of Threads(users) : 1
+  - Number of Threads(users) : 5
   - Ramp-up period(seconds) : 1
   - Loop Count : 1
 
