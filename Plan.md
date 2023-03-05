@@ -6,11 +6,12 @@
 - CustomException 처리
 - 채팅 내용 저장
 - 랜덤 채팅 구현하기
+- social login
+- stomp + jwt
 
 <br><br><br>
 
 ### 구현해야할 것
-- 로그인한 아이디로 사이트 이용하기
 - 채팅방 5분 삭제 취소하기 → cancle을 활용해서 Timer를 중지시키면 실행될 예정인 모든 작업을 취소한다고 함
-- social login
-- header에 token
+- 권한에 따라서 user와 관리자로 구분하기(현재는 nickname으로 구분)
+- 관리자 채팅 페이지 따로 분리시키기
