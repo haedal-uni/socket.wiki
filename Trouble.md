@@ -1,0 +1,30 @@
+## OAuth2
+### 문제 : 로그인이 되지 않음
+#### 1. HTTP ERROR 402
+![image](https://user-images.githubusercontent.com/74857364/223949588-b1a7b919-aed1-4ce2-8e66-da2cd893e46a.png)
+
+#### 2. invalid_user_info_response
+`[invalid_user_info_response] An error occurred while attempting to retrieve the UserInfo Resource: 404 Not Found: "{"msg":"Not Found","code":-404}"`
+
+### 해결 : application-oauth.properties 수정
+기존에 Kakao라는 entity를 User로 바꾸면서 전부 수정을 했는데 이 부분이 application-oauth.properties까지 바뀌게 되면서 kakao가 user로 변경되었고 
+
+`spring.security.oauth2.client.provider.kakao` 가 아닌 `spring.security.oauth2.client.provider.user`로 설정되어있었다.
+
+그래서 1번과 2번은 user로 된 일부 설정을 kakao로 다시 설정했더니 제대로 동작하였다.
+
+2번은 `spring.security.oauth2.client.provider.kakao.user-info-uri = https://kapi.kakao.com/v2/user/me` 부분이 잘못 작성됨
+
+<br><br>
+
+### 문제 : authorization_request_not_found
+로그인 인증이 성공적으로 끝난 후 CustomOAuthService가 실행이 되는데
+
+db에 없는 값을 저장하는 과정에서 에러가 떴다.
+
+### 해결 : Mapper 수정
+저장할때 nickname을 "sub"로 세팅해뒀는데 받은 값에서는 "sub"라는 값이 없어서 오류가 났다.
+
+"nickname"으로 수정했다. `.nickname((String) attributes.get("nickname"))`
+
+
