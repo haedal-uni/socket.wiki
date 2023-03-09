@@ -39,5 +39,18 @@ return User.builder()
     .build();
 }
 ```
+<br><br>
 
+### Authorization Request failed: java.lang.IllegalArgumentException: Invalid Client Registration with Id: user
+이 부분에 대해서 오류는 검색이 되었지만 해결방법이 나와있지 않아서 디버깅도 해보고 db도 다시 만들어서 해보다가 추측하게 되었다.
+
+```
+@GetMapping("/user/login")
+public String login(){
+    return "login";
+}
+```
+이 부분은 내가 로그인 구현할 때 Controller에 `/user/login` 으로 적용했는데 로그인 하려고하는 url로 직접 들어가면서 생긴 오류같다.
+
+다른 url로 입력해서 Security가 알아서 로그인하는 페이지로 접속하게 해줘야 해당 오류가 뜨지 않았다.
 
