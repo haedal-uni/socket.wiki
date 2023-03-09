@@ -23,8 +23,21 @@
 db에 없는 값을 저장하는 과정에서 에러가 떴다.
 
 ### 해결 : Mapper 수정
-저장할때 nickname을 "sub"로 세팅해뒀는데 받은 값에서는 "sub"라는 값이 없어서 오류가 났다.
+저장할때 nickname을 "sub"으로 세팅해뒀는데 받은 값에서는 "sub"라는 값이 없어서 오류가 났다.
 
-"nickname"으로 수정했다. `.nickname((String) attributes.get("nickname"))`
+
+받아오는 값에 대해 다시 설정
+
+```java
+Map<String, Object> kakao_account = (Map<String, Object>) attributes.get("kakao_account");
+Map<String, Object> properties = (Map<String, Object>) oAuth2User.getAttributes().get("properties");
+return User.builder()
+    .kakaoId((Long) attributes.get("id"))
+    .email((String) kakao_account.get("email"))
+    .password("")
+    .nickname( (String) properties.get("nickname"))
+    .build();
+}
+```
 
 
