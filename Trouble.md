@@ -1,4 +1,8 @@
 ## OAuth2
+블로그에 정리(아래 적힌 error를 제외한 나머지 error 정리 글) → [Oauth2 적용](https://haedal-uni.github.io/posts/OAuth2-%EC%A0%81%EC%9A%A9/#error)
+
+<br>
+
 ### 문제 : 로그인이 되지 않음
 #### 1. HTTP ERROR 402
 ![image](https://user-images.githubusercontent.com/74857364/223949588-b1a7b919-aed1-4ce2-8e66-da2cd893e46a.png)
