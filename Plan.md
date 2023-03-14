@@ -16,3 +16,4 @@
 - 권한에 따라서 user와 관리자로 구분하기(현재는 nickname으로 구분)
 - 관리자 채팅 페이지 따로 분리시키기
 - stateless redis
+- nickname 변경하면 token 재설정
