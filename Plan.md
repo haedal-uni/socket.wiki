@@ -1,13 +1,14 @@
 ### 현재 구현한 것
-- 기존에 채팅방을 생성하고 다시 들어갈 때 본인과 관리자만 다시 들어갈 수 있게 작성
-- mysql (roomId, nickname)
+- 채팅방은 본인과 관리자만 이용
+- mysql (roomId, user) 저장
 - 관리자만 채팅 리스트 띄워놓기
 - 채팅이 완료되면 채팅방 삭제시키기(+ 채팅 기록 삭제)
 - CustomException 처리
-- 채팅 내용 저장
-- 랜덤 채팅 구현하기
-- social login
+- 채팅 내용 저장(파일.txt)
+- 랜덤 채팅 구현
+- kakao login(OAuth2)
 - stomp + jwt
+- 채팅방 알림(toast)
 
 <br><br><br>
 
