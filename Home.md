@@ -5,7 +5,7 @@
   - Redis로 nickname, roomId 저장
 - 랜덤 채팅
   - roomId로 분리(random)
-  - 2명과 채팅
+  - 2명과 채팅 (JMeter 참고 [Wiki - JMeter](https://github.com/haedal-uni/socket/wiki/JMeter#jmeter) )
   - 채팅 대기 20초(2명이 채워져야 채팅 가능)
   - Redis로 nickname, roomId 저장
 
