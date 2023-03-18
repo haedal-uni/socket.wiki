@@ -9,6 +9,7 @@
 - kakao login(OAuth2)
 - stomp + jwt
 - 채팅방 알림(toast)
+- Redis 적용
 
 <br><br><br>
 
@@ -16,7 +17,6 @@
 - ~~채팅방 5분 삭제 취소하기 → cancle을 활용해서 Timer를 중지시키면 실행될 예정인 모든 작업을 취소한다고 함~~
 - 권한에 따라서 user와 관리자로 구분하기(현재는 nickname으로 구분)
 - 관리자 채팅 페이지 따로 분리시키기
-- stateless redis
 - nickname 변경하면 token 재설정 (user에 boolean 추가해서 nickname한번만 변경가능하게 함 + 중복체크)
 - 채팅방 삭제 방식 변경
   - 기존에 채팅방 삭제는 관리자가 채팅이 완료되었을 때 직접 삭제함
