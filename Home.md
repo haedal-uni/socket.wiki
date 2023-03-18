@@ -49,3 +49,13 @@
 ![AC_ 20230207-053150](https://user-images.githubusercontent.com/74857364/217248124-9e0ef4ff-30a0-4fd2-a3ff-8eef31909b54.gif)
 
 - 채팅방을 나가도 이 전 기록을 볼 수 있다.
+
+<br><br>
+
+---
+
+## [#16] 채팅방 알림 
+
+![AC_ 20230216-035344](https://user-images.githubusercontent.com/74857364/226099124-2ffdd185-673a-468d-97ef-69fe3a526668.gif)
+
+- 채팅방을 나갔을 때 새로 채팅이 오면 알림을 받아서 바로 채팅방에 접속할 수 있다.
