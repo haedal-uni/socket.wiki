@@ -1,3 +1,14 @@
+- 카카오 로그인(OAuth2)
+- 고객센터
+  - roomId로 분리(random)
+  - SSE 적용(채팅 알림)
+  - Redis로 nickname, roomId 저장
+- 랜덤 채팅
+  - roomId로 분리(random)
+  - 2명과 채팅
+  - 채팅 대기 20초(2명이 채워져야 채팅 가능)
+  - Redis로 nickname, roomId 저장
+
 <br>
 
 ## [#3] 채팅방 입장/퇴장 알림 및 채팅방 삭제 
