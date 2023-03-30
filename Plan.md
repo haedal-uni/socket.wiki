@@ -7,7 +7,7 @@
 - CustomException 처리
 - 채팅 내용 저장(파일.txt)
 - 랜덤 채팅 구현
-- kakao login(OAuth2)
+- kakao, google login(OAuth2)
 - stomp + jwt
 - 채팅방 알림(toast)
 - Redis 적용
