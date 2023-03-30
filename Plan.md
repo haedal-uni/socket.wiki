@@ -9,7 +9,7 @@
 - 랜덤 채팅 구현
 - kakao, google login(OAuth2)
 - stomp + jwt
-- 채팅방 알림(toast)
+- 채팅방 알림(SSE) 적용
 - Redis 적용
 - 읽은 msg와 안읽은 msg 구분(file 저장할 때 마지막에 적힌 수로 판단(connectUser))
 - 마지막 msg 띄워주기(file 마지막 msg만 가져와서 띄워줌)
