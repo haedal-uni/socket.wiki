@@ -59,3 +59,9 @@
 ![AC_ 20230216-035344](https://user-images.githubusercontent.com/74857364/226099124-2ffdd185-673a-468d-97ef-69fe3a526668.gif)
 
 - 채팅방을 나갔을 때 새로 채팅이 오면 알림을 받아서 바로 채팅방에 접속할 수 있다.
+
+---
+
+## 관리자 & USER 채팅
+
+![AC_ 20230405-010147](https://user-images.githubusercontent.com/74857364/229852178-a4c36349-6df4-4af3-b128-e4e5d0cd8a78.gif)
