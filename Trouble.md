@@ -29,7 +29,7 @@ public void connectUser(String status, String roomId, ChatMessage chatMessage) {
 #### 문제
 여러 사용자가 동시에 접속 및 접속 해제하는 경우에 동시성 문제가 발생할 수 있다. 
 
-이로 인해 Map(connectUsers)에 대한 동기화가 보장되지 않고, 여러 스레드에서 동시에 맵을 수정하면 예기치 않은 결과가 발생할 수 있다. 
+이로 인해 Map(connectUsers)에 대한 동기화가 보장되지 않고, 여러 스레드에서 동시에 맵을 수정하면 문제가 발생할 수 있다. 
 
 예를 들어, 여러 스레드가 동시에 connectUser method를 호출하면 접속자 수가 정확히 유지되지 않고 오류가 발생할 수 있다.
 
