@@ -29,6 +29,14 @@ public void connectUser(String status, String roomId, ChatMessage chatMessage) {
 ---
 
 ## 랜덤 채팅
+
+### 문제점
+랜덤 채팅을 시도를 하는 과정에서 접속자 수가 1명인 상태에서 20초가 초과되면 자동으로 접속이 끊겼다.
+
+그런데 랜덤 채팅을 test 하던 과정에서 20초 시간이 지나기 전 강제 종료 후 다시 랜덤 채팅을 시도할 경우
+
+기존 통신 시도와 새로 시작하는 것이 섞여서 띄워지게 되었다.
+
 [blog 정리](https://haedal-uni.github.io/posts/%EB%9E%9C%EB%8D%A4-%EC%B1%84%ED%8C%85-%EB%AC%B8%EC%A0%9C-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0/)   
     
 <br><br>
