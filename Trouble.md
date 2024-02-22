@@ -26,6 +26,8 @@ public void connectUser(String status, String roomId, ChatMessage chatMessage) {
 
 [blog 정리](https://haedal-uni.github.io/posts/%EB%8F%99%EC%8B%9C%EC%84%B1%EC%9D%84-%ED%86%B5%ED%95%9C-%EB%8B%A4%EC%A4%91-%EC%A0%91%EC%86%8D%EC%9E%90-%EA%B4%80%EB%A6%AC/)
 
+<br><br>
+
 ---
 
 ## 랜덤 채팅
